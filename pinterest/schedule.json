@@ -550,5 +550,97 @@
   "image": "pinterest/batch2/05-legacy-planner-d.jpg",
   "image_url": "https://raw.githubusercontent.com/afridhoniwan/shg-assets/main/pinterest/batch2/05-legacy-planner-d.jpg",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-25-pin",
+  "date": "2026-12-25",
+  "scheduled_at": "2026-12-25T14:00:00Z",
+  "time_wib": "21:00 WIB",
+  "batch": "batch13",
+  "book": "13",
+  "board": "Dementia Care Tips for Families",
+  "title": "Talking With Someone Living With Dementia",
+  "description": "Talking With Someone Living With Dementia: Turn off the TV and use their name; One idea at a time, spoken slowly; Offer simple choices: “Fish or chicken?”; Give time. Don't finish their sentences; Respond to the feeling. Don't argue or correct. Small changes in how you talk can make a big difference (NIA, NHS). More in The Dementia Care Planner, a printable guide. Dementia care tips, alzheimers caregiver, sundowning, dementia planner printable.",
+  "link": "https://secondhalfguides.gumroad.com/l/the_dementia_care_planner",
+  "alt_text": "Checklist. Talking With Someone Living With Dementia: Turn off the TV and use their name; One idea at a time, spoken slowly; Offer simple choices: “Fish or chicken?”; Give time. Don't finish their sentences; Respond to the feeling. Don't argue or correct.",
+  "topics": [
+   "Dementia Care",
+   "Alzheimer's Caregiving",
+   "Caregiver Tips",
+   "Aging Parents",
+   "Elderly Care"
+  ],
+  "image": "pinterest/batch13/13-dementia-care-planner-b.jpg",
+  "image_url": "https://raw.githubusercontent.com/afridhoniwan/shg-assets/main/pinterest/batch13/13-dementia-care-planner-b.jpg",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-26-pin",
+  "date": "2026-12-26",
+  "scheduled_at": "2026-12-26T14:00:00Z",
+  "time_wib": "21:00 WIB",
+  "batch": "batch13",
+  "book": "13",
+  "board": "Dementia Care Tips for Families",
+  "title": "Dementia Care Planner for Family Caregivers | Printable PDF",
+  "description": "Calmer days, clearer notes for the doctor and a plan for getting help. The Dementia Care Planner is a large-print printable PDF: about me and life story pages, sleep, behavior and symptom logs, home safety and wandering plan. Instant download, US Letter and A4. Dementia care tips, alzheimers caregiver, sundowning, dementia planner printable.",
+  "link": "https://secondhalfguides.gumroad.com/l/the_dementia_care_planner",
+  "alt_text": "Cover of The Dementia Care Planner next to one of its printable pages. Text: Dementia Care Planner for Family Caregivers.",
+  "topics": [
+   "Dementia Care",
+   "Alzheimer's Caregiving",
+   "Caregiver Tips",
+   "Aging Parents",
+   "Elderly Care"
+  ],
+  "image": "pinterest/batch13/13-dementia-care-planner-a.jpg",
+  "image_url": "https://raw.githubusercontent.com/afridhoniwan/shg-assets/main/pinterest/batch13/13-dementia-care-planner-a.jpg",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-pin",
+  "date": "2026-12-27",
+  "scheduled_at": "2026-12-27T14:00:00Z",
+  "time_wib": "21:00 WIB",
+  "batch": "batch13",
+  "book": "13",
+  "board": "Dementia Care Tips for Families",
+  "title": "Home Safety Checklist for Dementia",
+  "description": "Home Safety Checklist for Dementia: Handrails and bright tape on stair edges; Rugs, cords and clutter off walkways; Nightlights from the bed to the bathroom; Medicines, cleaning products and sharp tools locked up; Stove safety knobs or an automatic shut-off; Water heater set to 120°F (49°C). Based on NIA home safety tips. Check again as abilities change. More in The Dementia Care Planner, a printable guide. Dementia care tips, alzheimers caregiver, sundowning, dementia planner printable.",
+  "link": "https://secondhalfguides.gumroad.com/l/the_dementia_care_planner",
+  "alt_text": "Checklist. Home Safety Checklist for Dementia: Handrails and bright tape on stair edges; Rugs, cords and clutter off walkways; Nightlights from the bed to the bathroom; Medicines, cleaning products and sharp tools locked up; Stove safety knobs or an automatic shut-off; Water heater set to 120°F (49°C).",
+  "topics": [
+   "Dementia Care",
+   "Alzheimer's Caregiving",
+   "Caregiver Tips",
+   "Aging Parents",
+   "Elderly Care"
+  ],
+  "image": "pinterest/batch13/13-dementia-care-planner-c.jpg",
+  "image_url": "https://raw.githubusercontent.com/afridhoniwan/shg-assets/main/pinterest/batch13/13-dementia-care-planner-c.jpg",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-28-pin",
+  "date": "2026-12-28",
+  "scheduled_at": "2026-12-28T14:00:00Z",
+  "time_wib": "21:00 WIB",
+  "batch": "batch13",
+  "book": "13",
+  "board": "Dementia Care Tips for Families",
+  "title": "Printable Behavior and Sundowning Log | Large Print PDF",
+  "description": "Spot patterns and take clear notes to the doctor. The Dementia Care Planner is a large-print printable PDF: behavior and trigger log, a late-afternoon plan, a monthly symptom tracker. Instant download, US Letter and A4. Dementia care tips, alzheimers caregiver, sundowning, dementia planner printable.",
+  "link": "https://secondhalfguides.gumroad.com/l/the_dementia_care_planner",
+  "alt_text": "Cover of The Dementia Care Planner next to one of its printable pages. Text: Printable Behavior and Sundowning Log.",
+  "topics": [
+   "Dementia Care",
+   "Alzheimer's Caregiving",
+   "Caregiver Tips",
+   "Aging Parents",
+   "Elderly Care"
+  ],
+  "image": "pinterest/batch13/13-dementia-care-planner-a2.jpg",
+  "image_url": "https://raw.githubusercontent.com/afridhoniwan/shg-assets/main/pinterest/batch13/13-dementia-care-planner-a2.jpg",
+  "status": "pending"
  }
 ]
